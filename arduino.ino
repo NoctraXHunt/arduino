@@ -18,9 +18,12 @@ int leftMotorPin2 = 10;
 int trig = 3;
 int echo = 4;
 
+Servo srv;
+
 void setup()
 {
   srv.attach(2);
+
   pinMode(enableRightMotor, OUTPUT);
   pinMode(rightMotorPin1, OUTPUT);
   pinMode(rightMotorPin2, OUTPUT);
