@@ -20,7 +20,7 @@ int echo = 4;
 
 void setup()
 {
-  srv,attach(2);
+  srv.attach(2);
   pinMode(enableRightMotor, OUTPUT);
   pinMode(rightMotorPin1, OUTPUT);
   pinMode(rightMotorPin2, OUTPUT);
